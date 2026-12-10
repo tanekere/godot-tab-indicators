@@ -1,0 +1,86 @@
+{
+  "name": "godot-tab-indicators",
+  "displayName": "Godot Tab Indicators",
+  "description": "Draws Godot's tab marker icon on every tab character, like Godot's script editor.",
+  "version": "0.2.0",
+  "publisher": "tanekere",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Themes",
+    "Other"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "colors": [
+      {
+        "id": "godotTabs.foreground",
+        "description": "Colour of the tab markers.",
+        "defaults": {
+          "dark": "#ffffff33",
+          "light": "#00000033",
+          "highContrast": "#ffffff80",
+          "highContrastLight": "#00000080"
+        }
+      }
+    ],
+    "configuration": {
+      "title": "Godot Tab Indicators",
+      "properties": {
+        "godotTabs.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show markers on tab characters."
+        },
+        "godotTabs.glyph": {
+          "type": "string",
+          "default": "⇥",
+          "description": "Character used when godotTabs.style is \"text\" (e.g. ⇥, ›, →)."
+        },
+        "godotTabs.leadingOnly": {
+          "type": "boolean",
+          "default": false,
+          "description": "Only mark tabs used for indentation at the start of a line."
+        },
+        "godotTabs.fontSize": {
+          "type": "string",
+          "default": "0.85em",
+          "description": "CSS font size of the marker."
+        },
+        "godotTabs.style": {
+          "type": "string",
+          "enum": [
+            "godot",
+            "text"
+          ],
+          "default": "godot",
+          "enumDescriptions": [
+            "Godot's own tab icon (chevron + bar).",
+            "A text character set by godotTabs.glyph."
+          ],
+          "description": "How tabs are marked."
+        },
+        "godotTabs.size": {
+          "type": "number",
+          "default": 0.55,
+          "description": "Marker size relative to the editor font size (em)."
+        }
+      }
+    },
+    "commands": [
+      {
+        "command": "godotTabs.toggle",
+        "title": "Godot Tab Indicators: Toggle"
+      }
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tanekere/godot-tab-indicators.git"
+  }
+}
