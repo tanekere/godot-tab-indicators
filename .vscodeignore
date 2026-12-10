@@ -2,3 +2,4 @@ tab_test.py
 .gitignore
 *.vsix
 images/
+.github/

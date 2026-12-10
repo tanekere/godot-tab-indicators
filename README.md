@@ -48,3 +48,15 @@ npx @vscode/vsce package
 ## Credits
 
 Tab icon from the Godot Engine (MIT licence, Godot Engine contributors).
+
+## Releasing
+
+GitHub Actions builds the `.vsix` on every push and pull request (download it from the run's **Artifacts**).
+
+To release: bump `version` in `package.json`, commit, then push a matching tag:
+
+```sh
+git tag v0.2.1 && git push origin v0.2.1
+```
+
+That creates a GitHub release with the `.vsix` attached. If the repository has a `VSCE_PAT` secret (VS Code Marketplace token) or `OVSX_PAT` secret (Open VSX token), it also publishes there.
