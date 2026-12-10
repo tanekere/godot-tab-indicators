@@ -12,7 +12,7 @@ Tab icon from the Godot Engine (MIT licence, Godot Engine contributors).
 
 ## Install
 
-Download the `.vsix` from [Releases](https://github.com/tanekere/godot-tab-indicators/releases), then in VS Code: Extensions panel → `...` → **Install from VSIX…**.
+Build the `.vsix` (see below), then in VS Code: Extensions panel → `...` → **Install from VSIX…**.
 
 `tab_test.py` is a sample file indented with real tabs for trying it out.
 
