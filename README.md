@@ -2,11 +2,21 @@
 
 Draws Godot's own tab marker icon (chevron + bar) on every tab character, just like Godot's script editor.
 
+![Godot Tab Indicators with the True Godot Theme](images/true-godot-theme.png)
+
+<sub>With the "True Godot Theme" colour theme.</sub>
+
+<details>
+<summary>More screenshots (Godot 4.6 Modern grey)</summary>
+
 ![VS Code with Godot Tab Indicators](images/screenshot.png)
 
 ![Close-up of the tab markers](images/closeup.png)
 
-<sub>Screenshots: VS Code with editor colours matched to Godot 4.6's Modern theme, JetBrains Mono, and GDScript highlighting from the official godot-tools grammar. The colour theme is not part of this extension.</sub>
+<sub>VS Code with editor colours matched to Godot 4.6's Modern theme, JetBrains Mono, and GDScript highlighting from the official godot-tools grammar.</sub>
+</details>
+
+Colour themes are not part of this extension; the markers work with any theme.
 
 ## Settings
 
